@@ -1,0 +1,64 @@
+/* 画面全体*/
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* スタートボタン*/
+#startBtn {
+  width: 300px;
+  height: 100px;
+  background-color: #0078d4;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* Step1(最初は非表示）*/
+#step1 {
+  display: none;
+  text-align: center;
+}
+
+#step1 button {
+  display: block;
+  width: 280px;
+  margin: 12px auto;
+  padding: 14px;
+  font-size: 16px;
+}
+
+/* STEP2 共通*/
+.step2 {
+  display: none;
+  text-align: center;
+}
+
+.step2 button {
+  display: block;
+  width: 280px;
+  margin: 12px auto;
+  padding: 14px;
+  font-size: 16px;
+}
+
+#restartBtn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: #666;
+  color: white;
+  cursor: pointer;
+}
+
+#restartBtn:hover {
+  background-color: #444;
+}

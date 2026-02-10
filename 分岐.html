@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>レンタルタイプ診断</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+  <!--開始時期のボタン-->
+  <button id="startBtn">スタート</button>
+
+  <!--STEP1: 目的選択ボタン-->
+  <div id="step1">
+    <button id="ProgressBtn">出来高・記録・記録保存</button>
+    <button id="BeforeafterBtn">施工前後比較</button>
+    <button id="ExplanatoryBtn">説明資料・合意形成</button>
+    <button id="DisasterBtn">災害記録・迅速共有</button>
+  </div>
+
+  <!--STEP2:出来高系の分岐-->
+  <div id="step2-progress" class="step2">
+    <button class="routeBtn" data-route="模倣呼吸型">出来高</button>
+    <button class="routeBtn" data-route="不安回避型">記録</button>
+    <button class="routeBtn" data-route="基礎再現型">記録保存</button>
+    <button class="routeBtn" data-route="探求志向型">出来高・記録保存・比較測量</button>
+  </div>
+
+  <!--STEP2:施工前後系の分岐-->
+  <div id="step2-beforeafterBtn" class="step2">
+    <button class="routeBtn" data-route="高精度現況可視化型">高精度施工前後比較</button>
+    <button class="routeBtn" data-route="問題発見型">施工前後比較発見</button>
+  </div>
+
+  <!--STEP2:説明資料系の分岐-->
+  <div id="step2-explanatoryBtn" class="step2">
+    <button class="routeBtn" data-route="基本用">基本用セット</button>
+    <button class="routeBtn" data-route="高品質型">高品質型</button>
+  </div>
+
+  <!--STEP2:災害記録系の分岐-->
+  <div id="step2-disasterBtn" class="step2">
+    <button class="routeBtn" data-route="速報型">速報オフライン</button>
+    <button class="routeBtn" data-route="現地3Dモデル">現地3Dモデル形成</button>
+    <button class="routeBtn" data-route="高精度解析型">災害解析</button>
+  </div>
+
+  <!--結果表示-->
+  <div id="result" style="display: none; text-align: center;">
+    <img id="resultImage" src="" style="max-width: 300px;">
+    <br>
+    <button id="restartBtn">スタートに戻る</button>
+  </div>
+
+   <!--JS読み込み（ od-->
+   <script src="script.js"></script>
+  </body>
+</html>
